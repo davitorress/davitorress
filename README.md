@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="Davi Torres, Front-end Developer" width="100%">
+  <img src="./assets/header-light.svg" alt="Davi Torres, Software Developer" width="100%">
 </picture>
 
-I build large-scale e-commerce front-ends with **React, Next.js and TypeScript** at [Compass UOL](https://compass.uol/en/home/). I care most about web performance, accessibility and helping early-career developers grow.
+I build large-scale e-commerce applications with **React, Next.js and TypeScript** at [Compass UOL](https://compass.uol/en/home/). I care most about web performance and accessibility.
 
 **[LinkedIn](https://linkedin.com/in/davitorress)** · **[Instagram](https://instagram.com/davitorress)**
 
