@@ -1,7 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="Davi Torres, Software Developer. Building e-commerce at Compass UOL. Focus: performance and accessibility. Main stack: React, Next.js, TypeScript. Osiris: Intel AI Festival 2024 winner." width="100%">
+  <img src="./assets/header-light.svg" alt="Davi Torres, Software Developer" width="100%">
 </picture>
+
+I build large-scale e-commerce applications with **React, Next.js and TypeScript** at [Compass UOL](https://compass.uol/en/home/). I care most about web performance and accessibility.
 
 **[LinkedIn](https://linkedin.com/in/davitorress)** · **[Instagram](https://instagram.com/davitorress)**
 
@@ -17,7 +19,7 @@ A mobile app that helps people identify, grow and cook unconventional food plant
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" alt="TypeScript, React, Next.js, Tailwind CSS, Redux, React Native, Expo, Vitest, Testing Library, Node.js, MySQL, MongoDB, Firebase" width="100%">
+  <img src="./assets/stack-light.svg" alt="TypeScript, React, Next.js, Tailwind CSS, Redux, React Native, Expo, Vitest, Testing Library, Node.js, MySQL, MongoDB, Firebase">
 </picture>
 
 ## Experience
